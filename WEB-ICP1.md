@@ -37,6 +37,8 @@ In Class Programming WEB ICP1:
 8. Create a branch for your repo and make a pull request
 
 ![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/Documentation/screenshot/pullR.JPG)
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/Documentation/screenshot/pullRead.JPG)
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/Documentation/screenshot/PullReadme.JPG)
 ![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/Documentation/screenshot/BRANCH.JPG) 
 9. Create an issue and describe your pull request 
 ![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/Documentation/screenshot/issue.JPG)
