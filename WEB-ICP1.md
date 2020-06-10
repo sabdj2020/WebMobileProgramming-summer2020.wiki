@@ -2,7 +2,9 @@ Welcome to the WebMobileProgramming-summer2020 wiki!
 
 
 In Class Programming WEB ICP1:
-1. WebStorm installed 
+1. Download and Install WebStorm 
+
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/Documentation/screenshot/WEBSTOMDOWN.JPG)
 
 ![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/Documentation/screenshot/WEBSTORM.JPG)
 
