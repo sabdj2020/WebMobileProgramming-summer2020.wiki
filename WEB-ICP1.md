@@ -4,7 +4,7 @@ Welcome to the WebMobileProgramming-summer2020 wiki!
 In Class Programming WEB ICP1:
 1. WebStorm installed 
 
-![](C:\Users\sdjed\OneDrive\Documents\UMKC-MASTER\ThirdSemester\Mobile-WebApp\GitHub\WebMobileProgramming-summer2020\Documentation\screenshot/WEBSTORM.JPG)
+![](Documentation/screenshot/WEBSTORM.JPG)
 
 
 2. Create a GitHub account. Create a repository in remote GitHub. Clone it to the local machine. Create 2 (Source and Documentation) directories in local GitHub   
