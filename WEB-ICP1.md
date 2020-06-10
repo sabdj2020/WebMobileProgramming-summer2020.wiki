@@ -27,6 +27,8 @@ In Class Programming WEB ICP1:
 ![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/Documentation/screenshot/readme.JPG)
 6. Create a wiki page for your first ICP(Web_ICP1) and explain what you did in your first ICP (use the screenshots took in step3) 
 
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/Documentation/screenshot/wiki.JPG)
+
 7. Fork any existing repository (Ex: https://github.com/angular/angular) 
 ![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/Documentation/screenshot/FORK.JPG)
 ![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/Documentation/screenshot/FORK2.JPG)
