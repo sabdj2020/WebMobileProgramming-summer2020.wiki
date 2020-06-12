@@ -4,9 +4,9 @@ Welcome to the WebMobileProgramming-summer2020 wiki!
 In Class Programming WEB ICP1:
 1. Download and Install WebStorm 
 
-![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/ICP1/blob/master/Documentation/screenshot/WEBSTOMDOWN.JPG)
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/ICP1/screenshot/WEBSTOMDOWN.JPG)
 
-![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/Documentation/screenshot/WEBSTORM.JPG)
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/Documentation/ICP1/screenshot/WEBSTORM.JPG)
 
 
 2. Create a GitHub account. Create a repository in remote GitHub. Clone it to the local machine. Create 2 (Source and Documentation) directories in local GitHub  
