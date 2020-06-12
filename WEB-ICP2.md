@@ -20,8 +20,13 @@
     <li>HTML is the language used to build websites </li>
     <li>It forms the basic structure of a web page </li>
     <li> All text and content that you see on the internet is built using HTML</li>
-</ol>`
+</ol>`<br>
 • at least two div & span elements <br>
+`<div>
+    <h3>This is a div1</h3>
+    <p>my first div for my first HTML page</p>
+    <a href="https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5">link to HTML MDN web docs</a>
+</div>`
 • at least four block and inline elements <br>
 • images at appropriate locations in the HTML file and should be clickable, i.e., when you click the image, it should redirect you to the location of the image in a new tab <br>
 • any relevant video/YouTube video. The video should have controls like play, pause, etc. <br>
