@@ -1,7 +1,7 @@
 # HTML Task 
 
-1.I crated an HTML document named "index.html". <br>
-2.this HTML document contain<br>
+1.I created an HTML document named "index.html". <br>
+2.this HTML document contains the followings<br>
 • paragraphs <br>
 `<p>HTML5 is the latest evolution of the standard that defines HTML. The term represents two different concepts. It is a new version of the language HTML, with new elements, attributes, and behaviors, and a larger set of technologies that allows the building of more diverse and powerful Web sites and applications. This set is sometimes called HTML5 & friends and often shortened to just HTML5.</p>
 `<br>
