@@ -12,8 +12,10 @@
 • at least two div & span elements <br>
 • at least four block and inline elements <br>
 • images at appropriate locations in the HTML file and should be clickable, i.e., when you click the image, it should redirect you to the location of the image in a new tab <br>
-• any relevant video/YouTube video. The video should have controls like play, pause, etc. <br>
+• any relevant video/YouTube video. The video should have controls like play, pause, etc. <br><br>
 
+
+### This is the code source, I put the explanations in the comments <br>
 ![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/ICP2/screenshot/code1.JPG)
 ![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/ICP2/screenshot/code1cont.JPG)
 
