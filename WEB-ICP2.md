@@ -25,9 +25,19 @@
 ![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/ICP2/screenshot/output1.JPG)
 ![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/ICP2/screenshot/outputcont.JPG)
 
-CSS Task 
+## CSS Task 
 1. Download the Source Code and run the starter code given in the 'Inclass' folder with WebStorm <br>
 2. I added the notifications icon in the corner of the page and the recently opened tabs below the search bars of Google.<br><br>
+
+### after adding code to the file downloaded
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/ICP2/screenshot/codeadd.JPG)
+
+<br>
+### output
+
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/ICP2/screenshot/output2.JPG)
+
+
  
 I created a 'cube-shaped color grid' using HTML <div>, <span> elements and CSS elements • Each color grid should be 70 × 70 • The cube should be center-aligned • No mandatory of colors (you can choose colors of your like) <br>
  
