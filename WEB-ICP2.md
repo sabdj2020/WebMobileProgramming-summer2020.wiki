@@ -40,4 +40,15 @@
 
  
 I created a 'cube-shaped color grid' using HTML <div>, <span> elements and CSS elements • Each color grid should be 70 × 70 • The cube should be center-aligned • No mandatory of colors (you can choose colors of your like) <br>
+
+### code
+
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/ICP2/screenshot/code3.JPG)
+
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/ICP2/screenshot/code3css.JPG)
+### output
+
+https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/ICP2/screenshot/output.JPG
+
+
  
