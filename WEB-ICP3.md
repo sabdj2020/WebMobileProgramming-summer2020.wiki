@@ -1,1 +1,2 @@
-IC
+task1: Rock-Paper-Scissors(https://en.wikipedia.org/wiki/Rock–paper–scissors) a. Build the game of rock paper scissors using JavaScript b. A basic UI will be necessary c. Hint: You can use a random number generator and conditional statements to build the application (by comparing the numbers) 
+d. Example UI:
