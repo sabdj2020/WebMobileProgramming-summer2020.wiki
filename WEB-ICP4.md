@@ -5,5 +5,8 @@
 When the user mouse hovers on the image, it should change the background of the empty frame with relevant images and text. For example, when the mouse hovered on the first image in Image I, it should change the contents (both background-image and text) of the empty frame, as shown in Image II. 
 Code Reference: https://codepen.io/saisrinarne/pen/RwbZdyy <br>
 
+## Task2: GitHub User Finder
+Create an app which makes the call to the GitHub API (https://api.github.com/) and displays the following user's account details when any user searched by username • Name of the user • The ID of the user  • Profile picture  • Link to the user's account 
+
 
 
