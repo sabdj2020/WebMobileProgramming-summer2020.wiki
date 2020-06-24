@@ -10,4 +10,8 @@ Develop a basic countdown timer application using Angular (not AngularJS) elemen
  ### Install
 npm install ngx-countdown --save
 
-import CountdownModule
+### import CountdownModule
+in my app.module.ts file
+
+* import { CountdownModule } from 'ngx-countdown'; 
+* add CountdownModule to import in app.module.ts
