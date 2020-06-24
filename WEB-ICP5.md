@@ -1,6 +1,13 @@
 # To-do application 
 Develop a basic to-do list application using Angular (not AngularJS) elements which are discussed and used in Use Case 
+
+## CODE
  
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/ICP5/Documentation/screen/code-todo1.JPG)
+
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/ICP5/Documentation/screen/code-todo2.JPG)
+
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/ICP5/Documentation/screen/code-todo3.JPG)
 
 
 
@@ -15,3 +22,12 @@ in my **app.module.ts** file
 
 * import { CountdownModule } from 'ngx-countdown'; 
 * add CountdownModule to import in app.module.ts
+
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/ICP5/Documentation/screen/code-count1.JPG)
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/ICP5/Documentation/screen/code-cout2.JPG)
+
+## OUTPUT
+
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/ICP5/Documentation/screen/output0.JPG)
+
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/ICP5/Documentation/screen/outout1.JPG)
