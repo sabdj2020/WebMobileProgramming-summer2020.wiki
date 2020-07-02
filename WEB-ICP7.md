@@ -184,3 +184,19 @@ router.delete('/:id', function (req, res, next) {
 module.exports = router;
 
 ```
+
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/ICP7/Documentation/screen/output1.JPG)
+
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/ICP7/Documentation/screen/output2.JPG)
+
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/ICP7/Documentation/screen/output3.JPG)
+
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/ICP7/Documentation/screen/output4.JPG)
+
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/ICP7/Documentation/screen/output5.JPG)
+
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/ICP7/Documentation/screen/output6.JPG)
+
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/ICP7/Documentation/screen/output7.JPG)
+
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/ICP7/Documentation/screen/output8.JPG)
