@@ -101,8 +101,6 @@ public class HomePage extends AppCompatActivity {
 
 
 ```
-
-![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP1/Documentation/code-permis.JPG)
 ### OUTPUT
 ![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP1/Documentation/output1.JPG)
 
