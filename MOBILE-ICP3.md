@@ -184,4 +184,9 @@ TODO: 3. Parse the jsonResponse string obtained in step 2 above into JSONObject 
 
 ### OUTPUT
 
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP3/Documentation/screen/output1.JPG)
+
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP3/Documentation/screen/output3.JPG)
+
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP3/Documentation/screen/output4.JPG)
 
