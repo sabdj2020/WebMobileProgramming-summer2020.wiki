@@ -171,14 +171,43 @@ public class EarthquakeActivity extends AppCompatActivity {
 ### QueryUtils.java 
 TODO: 1. Create a URL from the requestUrl string and make a GET request to it
 ```java
- url = new URL(requestUrl);
+//TODO: 1. Create a URL from the requestUrl string and make a GET request to it
+url = new URL(requestUrl);
 ```
 TODO: 2. Read from the Url Connection and store it as a string(jsonResponse)
 ```java
-jdvsjjvdjvfjfv
+//TODO: 2. Read from the Url Connection and store it as a string(jsonResponse)
+            HttpURLConnection conn = (HttpURLConnection) url.openConnection();
+            InputStream inputStream = new BufferedInputStream(conn.getInputStream());
+            BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(inputStream));
+            String inputline;
+            while ((inputline = bufferedReader.readLine()) != null) {
+                stringres.append(inputline);
+            }
+            jsonResponse = stringres.toString();
 ```
 
 TODO: 3. Parse the jsonResponse string obtained in step 2 above into JSONObject to extract the values of "mag","place","time","url"for every earth quake and create corresponding Earthquake objects with them Add each earthquake object to the list(earthquakes) and return it.
+
+```java
+  try {
+                JSONObject object = new JSONObject(jsonResponse);
+                JSONArray val = object.getJSONArray("features");
+                JSONObject object2;
+                JSONObject object1 = new JSONObject(val.getString(0));
+
+                for (int i = 0; i < val.length(); i++) {
+                    object1 = new JSONObject(val.getString(i));
+                    object2 = new JSONObject(object1.getString("properties"));
+                    Earthquake e = new Earthquake(Double.parseDouble(object2.getString("mag")), object2.getString("place"), Long.parseLong(object2.getString("time")), object2.getString("url"));
+                    earthquakes.add(e);
+                    Log.d("App", object2.getString("mag"));
+                }
+
+            } catch (Throwable t) {
+                Log.e("App", "parse JSON problem: \"" + jsonResponse + "\"");
+            }
+```
              
 
 
