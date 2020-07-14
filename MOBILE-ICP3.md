@@ -2,8 +2,10 @@
 * The main activity should be a list of earthquakes with information
 * On clicking any item Earthquake, the user must be directed to the webpage of USGS which contains further information about the earthquake in the web browser.  
 * Follow all the three TODO instructions in the QueryUtils.java file and two more TODO instructions in the EarthquakeActivity.java file and AndroidManifest.xml to complete the functionality 
+
 **Source Code:** https://umkc.box.com/s/o74fmkqyxbyr3kvlwuh7a9br3fqkk09d  
-**API endpoint: ** https://earthquake.usgs.gov/fdsnws/event/1/  
+
+**API endpoint:** https://earthquake.usgs.gov/fdsnws/event/1/  
  
 ### CODE
 ### AndroidManifest.xml
