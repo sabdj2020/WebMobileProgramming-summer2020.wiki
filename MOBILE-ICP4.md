@@ -4,7 +4,7 @@ Source Code: https://umkc.box.com/s/ueml3igkextm23r9ranufk44cjk9p5ie
 * Hint: Use Location service and Geocoder classes to complete the task 
 * Reference: https://developers.google.com/maps/documentation/android-api/current-place-tutorial 
 
-
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP4/Documentation/LOC.JPG)
 ### OUTPUT
 
 ![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP4/Documentation/out1.JPG)
@@ -13,6 +13,11 @@ Source Code: https://umkc.box.com/s/ueml3igkextm23r9ranufk44cjk9p5ie
 
 ### Task2
 Camera: Modify the CameraActivity class to capture the image 
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP4/Documentation/code-save.JPG)
+
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP4/Documentation/code-load.JPG)
+
+### OUTPUT
 
 ![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP4/Documentation/code-camera.JPG)
 
