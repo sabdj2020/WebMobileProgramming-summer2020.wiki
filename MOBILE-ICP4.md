@@ -13,11 +13,6 @@ Source Code: https://umkc.box.com/s/ueml3igkextm23r9ranufk44cjk9p5ie
 
 ### Task2
 Camera: Modify the CameraActivity class to capture the image 
-![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP4/Documentation/code-save.JPG)
-
-![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP4/Documentation/code-load.JPG)
-
-### OUTPUT
 
 ![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP4/Documentation/code-camera.JPG)
 
@@ -39,5 +34,11 @@ Audio (microphone): Modify the AudioRecordingActivity class to record and reply 
 
 ### Task4
  Storage: Modify the StorageActivity class to store and display the stored text 
+
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP4/Documentation/code-save.JPG)
+
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP4/Documentation/code-load.JPG)
+
+### OUTPUT
 
 ![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP4/Documentation/out10.JPG)![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP4/Documentation/out11.JPG)![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP4/Documentation/out12.JPG)![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP4/Documentation/out13.JPG)![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP4/Documentation/out14.JPG)![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP4/Documentation/out15.JPG)
