@@ -10,6 +10,18 @@ Create a Medical Assistant Application in the following steps.
 5. Then the user clicks on the mic button to say, "My name is" +<your name> 
 6. Extract the name of the user and then save it as editor level. 
  
-```java
+### CODE
 
-```
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP6/Documentation/code-1.JPG)
+
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP6/Documentation/code0.JPG)
+
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP6/Documentation/code1.JPG)
+
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP6/Documentation/code2.JPG)
+
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP6/Documentation/code3.JPG)
+
+### OUTPUT
+
+![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP6/Documentation/out1.JPG)![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP6/Documentation/out3.JPG)![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP6/Documentation/out4.JPG)![](https://github.com/sabdj2020/WebMobileProgramming-summer2020/blob/master/MOBILE-ICP6/Documentation/out5.JPG)
